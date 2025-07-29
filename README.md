@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ashmit Khurana</h1>
 <h3 align="center">Pixel Playmaker && Code Conjurer</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ashmitkhurana" alt="ashmitkhurana" /></a> </p>
-
 - 👨‍💻 All of my projects are available at [https://www.ashmitkhurana.com](https://www.ashmitkhurana.com)
 
 - 💬 Ask me about **oh my zsh, homebrew, thebrowsercompany, etc**
