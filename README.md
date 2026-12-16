@@ -1,31 +1,52 @@
-# 💫 About Me:
-🔭 I’m currently working on starting my own Design & Development Studio<br>👯 I’m looking to collaborate on any new & unique ideas <br>🤝 I’m looking for help with UI/UX Design for Web based Projects
+<p align="center">
+  <a href="https://www.ashmitkhurana.com"><img src="assets/banner.png" alt="Ashmit Khurana, Full-Stack Developer. Building across interfaces, systems, and AI. A small green budgie sits on an orange ribbon." width="100%"></a>
+</p>
 
+### Hey, I'm Ashmit.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ashmitkhurana_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashmitkhurana) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashmit.khu@gmail.com) 
+I care about how it works, and how it feels. So I build both sides: the interface you touch and the systems behind it.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=for-the-badge&logo=SquareEnix&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ashmitkhurana&theme=midnight-purple&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ashmitkhurana&theme=midnight-purple&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ashmitkhurana&theme=midnight-purple&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+Right now I'm Front End Lead at [Alpha Block](https://www.ashmitkhurana.com/work/alpha-block), and a full-stack developer at [Gamorite](https://gamorite.gg), where I led the UI revamp. I also started [The High Studio](https://thehighstudio.com), a design and development studio. And at night I build things like this one:
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ashmitkhurana&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+## Mindspace
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+**One memory for every AI you use. On your computer. Yours.**
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ashmitkhurana&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
+<a href="https://youtu.be/rKcWTRXNe3Q"><img src="assets/mindspace-film.png" alt="Watch the Mindspace film, 1 minute 31 seconds" width="100%"></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=ashmitkhurana&icon=0&color=12)](https://visitcount.itsvg.in)
+I got tired of repeating myself to every AI, so I gave them all one memory. It saves what I say, learns lasting facts from my own words, and tidies itself at night. Then Claude, ChatGPT and the rest all know the same me.
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/ashmitkhurana) 
+**39,000+** messages remembered &nbsp;·&nbsp; **1,800+** automated tests &nbsp;·&nbsp; **9 days** from the first line of code to the film
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+AI wrote most of the code. I decided what it should be, argued with it, tested it, broke it, and said no a lot.
+
+It's free, and the code is public. Open it in your AI and say **"set me up"**.
+
+**[Get it](https://github.com/ashmitkhurana/mindspace)** &nbsp;·&nbsp; [Watch the film](https://youtu.be/rKcWTRXNe3Q) &nbsp;·&nbsp; [Read the story](https://medium.com/@ashmit.khu/i-got-tired-of-repeating-myself-to-every-ai-so-i-gave-them-all-one-memory-279e3ab752da) &nbsp;·&nbsp; [See the case study](https://www.ashmitkhurana.com/work/mindspace)
+
+## More things I've made
+
+<p align="center">
+  <a href="https://www.ashmitkhurana.com/work/alpha-block"><img src="assets/alphablock.png" alt="Alpha Block: real-time crypto intelligence" width="49%"></a>
+  <a href="https://www.ashmitkhurana.com/work/sleepara"><img src="assets/sleepara.png" alt="Sleepara: sleep health, with specialists on call" width="49%"></a>
+  <a href="https://www.ashmitkhurana.com/work/arcadia-design"><img src="assets/arcadia.png" alt="Arcadia Designs: a home for a Canadian architecture studio" width="49%"></a>
+  <a href="https://www.ashmitkhurana.com/work/eventsync"><img src="assets/eventsync.png" alt="EventSync: events, RSVPs and analytics in one place" width="49%"></a>
+</p>
+
+[See all of it on my site →](https://www.ashmitkhurana.com/work)
+
+## What I reach for
+
+- **Interfaces:** TypeScript, React, Next.js, Tailwind CSS, Figma
+- **Systems:** Node.js, SQLite, MongoDB, REST APIs, real-time data
+- **AI:** Claude Code, Codex, MCP, local models
+
+## Also true
+
+- The bird up there is Mija. She's real. So is Agent 47, the blue one, who got her name because she bit like she was being paid for it.
+- Oracle rejected me for ten months. I have a server now. It's not theirs.
+- I grew up on GTA, Prince of Persia and Road Rash.
+
+## Say hi
+
+[ashmitkhurana.com](https://www.ashmitkhurana.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ashmitkhurana) &nbsp;·&nbsp; [Instagram](https://instagram.com/ashmitkhurana_) &nbsp;·&nbsp; [itsme@ashmitkhurana.com](mailto:itsme@ashmitkhurana.com)
